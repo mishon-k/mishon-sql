@@ -1,18 +1,4 @@
 # Зависимости
 node_modules/
 
-# Сгенерированная база данных (создаётся скриптом init_db.mjs)
-start.db
-start.db-journal
-start.db-wal
-start.db-shm
-*.db
 
-# Логи и временные файлы
-*.log
-npm-debug.log*
-.DS_Store
-Thumbs.db
-
-# Редакторы
-.idea/
